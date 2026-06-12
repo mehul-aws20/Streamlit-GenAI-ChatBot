@@ -1,0 +1,9 @@
+BASIC OVERVIEW OF THE CHATBOT HOW IT IS PERFORMING----->>>>
+
+        user_query
+        display user query
+        save query---> chathistory
+        send the chat history to llm
+        get response from llm
+        save response--->chathistory
+        display llm responds on screen
